@@ -1,0 +1,34 @@
+# Скомпилированные бинарники (твоя утилита)
+util
+main
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Тестовые бинарники и покрытие
+*.test
+*.out
+
+# Файлы рабочих пространств (если начнешь делать multi-module)
+go.work
+go.work.sum
+
+# Зависимости (если когда-нибудь сделаешь go mod vendor)
+/vendor/
+
+# Настройки редакторов (VS Code / JetBrains)
+.idea/
+.vscode/
+# Если хочешь шарить настройки VS Code для WSL — раскомментируй:
+# !.vscode/settings.json
+
+# ОС (Windows/Mac/Linux)
+.DS_Store
+Thumbs.db
+
+# Переменные окружения (если начнешь использовать godotenv)
+.env
+.env.*
+
